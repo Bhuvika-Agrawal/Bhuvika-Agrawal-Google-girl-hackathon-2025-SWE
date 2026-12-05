@@ -43,7 +43,9 @@ htmlcov/
 
 # Generated Files
 generated_code.*
+generated_tests.*
 test_generated_code.*
+generated_workspace/
 optimized_code.*
 debugged_code.*
 *.backup.*
